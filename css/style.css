@@ -1,0 +1,276 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #2563eb;
+    padding: 40px 15px;
+    color: #1e293b;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+/* Form Styling */
+form {
+    background: #2563eb;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+	color:#fff;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+	font-weight:bold;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    width: 100%;
+	border:1px solid #fff;
+}
+
+.add-btn:hover {
+    background: #2563eb;
+}
+
+/* Filter Buttons */
+.filters {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background: #2563eb;
+    color: #fff;
+	margin:0 2px; 
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Task List */
+.task-list {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 12px;
+    background: #2563eb;
+    border: 1px solid #000;
+    border-radius: 8px;
+	color:#fff;
+}
+
+.task-info {
+    flex: 1;
+}
+
+.task-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.task-details {
+    color: #000;
+    font-size: 13px;
+    margin-top: 8px;
+	font-weight:bold;
+}
+
+/* Priority Colors */
+.priority {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.low {
+    background: #15803d;
+    color: #fff;
+}
+
+.medium {
+    background: #b45309;
+    color: #fff;
+}
+
+.high {
+    background: #ee1121;
+    color: #fff;
+}
+
+/* Completed Task */
+.completed .task-title {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.completed {
+    opacity: 0.7;
+}
+
+/* Edit and Delete Buttons */
+.task-actions {
+    display: flex;
+}
+
+.edit-btn {
+    background: #2563eb;
+    color: #fff;
+	border:2px solid #fff;
+	margin:0 5px ;
+}
+
+.delete-btn {
+    background: #ee1121;
+    color: #fff;
+	border:2px solid #fff;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #000;
+    font-size: 13px;
+	font-weight:bold;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    .container {
+        padding: 22px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    select {
+        width: 100%;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 5px;
+    }
+
+    .task {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 13px;
+    }
+
+    .task-info {
+        width: 100%;
+    }
+
+    .task-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .task-title {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .task-details {
+        font-size: 12px;
+    }
+}
