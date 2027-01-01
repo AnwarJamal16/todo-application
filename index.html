@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Task !</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>My Daily Tasks</h1>
+    <!-- Add Task Form -->
+    <h2>Add New Task</h2>
+    <form action="#" method="post">
+        <label for="task-title">Task Title</label>
+        <input type="text" id="task-title"  placeholder="Enter your task..." required>
+        <label for="due-date">Due Date</label>
+        <input type="date" id="due-date" required>
+
+        <label for="priority">Priority</label>
+        <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+        </select>
+        <button type="submit" class="add-btn"> + Add Task</button>
+    </form>
+
+    <!-- Task Filters -->
+    <h2>My Tasks</h2>
+    <div class="filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Active</button>
+        <button class="filter-btn">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul class="task-list">
+
+        <li class="task">
+            <div class="task-info">
+                <p class="task-title">
+                    <input type="checkbox">
+                    Complete HTML Assignment
+                </p>
+                <span class="priority high">High Priority</span>
+                <p class="task-details">Due: 30 December 2026</p>
+            </div>
+            <div class="task-actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </li>
+
+        <li class="task">
+            <div class="task-info">
+                <p class="task-title">
+                    <input type="checkbox">
+                    Read JavaScript Notes
+                </p>
+                <span class="priority medium">Medium Priority</span>
+                <p class="task-details">Due: 31 December 2026</p>
+            </div>
+            <div class="task-actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </li>
+
+        <li class="task completed">
+            <div class="task-info">
+                <p class="task-title">
+                    <input type="checkbox" checked>
+                    Organize Study Materials
+                </p>
+                <span class="priority low">Low Priority</span>
+                <p class="task-details">Due: 2 January 2027</p>
+            </div>
+            <div class="task-actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </li>
+
+        <li class="task">
+            <div class="task-info">
+                <p class="task-title">
+                    <input type="checkbox">
+                    Prepare Project Presentation
+                </p>
+                <span class="priority high">High Priority</span>
+                <p class="task-details">Due: 3 January 2027</p>
+            </div>
+            <div class="task-actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </li>
+
+        <li class="task">
+            <div class="task-info">
+                <p class="task-title">
+                    <input type="checkbox">
+                    Exercise for 30 Minutes
+                </p>
+                <span class="priority medium">Medium Priority</span>
+                <p class="task-details">Due: 4 January 2027</p>
+            </div>
+            <div class="task-actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </li>
+
+    </ul>
+
+    <footer class="footer">
+        <p>© 2026 My Daily Task.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
