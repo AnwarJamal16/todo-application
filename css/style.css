@@ -274,3 +274,32 @@ button {
         font-size: 12px;
     }
 }
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .task {
+        flex-wrap: wrap;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .actions {
+        width: 100%;
+    }
+
+}
